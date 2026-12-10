@@ -1,0 +1,1 @@
+mediapipe==0.10.21\nopencv-python==4.11.0.86\nnumpy==1.26.4\n
